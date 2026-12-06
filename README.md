@@ -11,3 +11,5 @@
 [![Mahir29Flame's GitHub achievements](https://gitshine.com/card/Mahir29Flame?theme=night&layout=achievements)](https://gitshine.com/achievements/Mahir29Flame)
 [![Mahir29Flame's GitHub stats](https://gitshine.com/card/Mahir29Flame?theme=night&layout=week)](https://gitshine.com/stats/Mahir29Flame)
 [![Mahir29Flame's GitHub stats](https://gitshine.com/card/Mahir29Flame?theme=night&layout=years)](https://gitshine.com/stats/Mahir29Flame)
+
+![Profile Views](https://komarev.com/ghpvc/?username=NJ29Flame&color=blueviolet&style=flat-square)
